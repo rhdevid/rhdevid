@@ -29,3 +29,8 @@
 * 🔒 **My Custom Tech:** Developer of the **VerText** obfuscation engine (a custom 8-layer encoding pipeline using Latin, Cyrillic, symbols, and numbers).
 * 🧠 **Mindset:** Strongly believe that **Logic, Mathematics, and English** are the true foundations for any great programmer.
 * 📦 **Legacy Archive:** Old repositories can still be found on my previous profile [@rhdev29](https://github.com).
+
+* Words of Wisdom
+"It's better to work hard even if people laugh at you, rather than doing nothing and failing in the future. Just like the sun, it might be covered by the rain right now, but once the rain leaves, it will shine brighter than ever."
+
+📬 How to reach me: Check out my active web portfolio at rhdev-portofolio.my.id
